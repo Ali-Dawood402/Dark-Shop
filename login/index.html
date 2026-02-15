@@ -1,0 +1,56 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container" id="signupContainer">
+        <h2>Sign Up</h2>
+        <div class="input-container">
+            <input type="text" id="name" placeholder=" ">
+            <label for="name">Name</label>
+            <span class="error" id="nameError"></span>
+        </div>
+        <div class="input-container">
+            <input type="email" id="email" placeholder=" ">
+            <label for="email">Email</label>
+            <span class="error" id="emailError"></span>
+        </div>
+        <div class="input-container">
+            <input type="number" id="age" placeholder=" ">
+            <label for="age">Age</label>
+            <span class="error" id="ageError"></span>
+        </div>
+        <div class="input-container">
+            <input type="password" id="password" placeholder=" ">
+            <label for="password">Password</label>
+            <span class="error" id="passwordError"></span>
+        </div>
+        <button onclick="signUp()">Sign Up</button>
+    </div>
+    <div class="container" id="loginContainer" style="display: none;">
+        <h2>Login</h2>
+        <div class="input-container">
+            <input type="email" id="loginEmail" placeholder=" ">
+            <label for="loginEmail">Email</label>
+        </div>
+        <div class="input-container">
+            <input type="password" id="loginPassword" placeholder=" ">
+            <label for="loginPassword">Password</label>
+        </div>
+        <button onclick="login()">Login</button>
+        <span class="error" id="loginError"></span>
+    </div>
+
+    <script src="script.js">
+
+    </script>
+
+
+</body>
+
+</html>
